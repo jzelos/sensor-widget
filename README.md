@@ -51,7 +51,7 @@ with watercooling. On other hardware:
 ## About the `aidlc` folder
 
 This was a test project for AI-DLC, an AI-driven development workflow. `aidlc/` holds the
-requirements, plans and test records it produced, and `.claude/` holds the workflow itself.
+requirements, plans and test records it produced. The workflow tooling itself is not included.
 
 ## Licence
 
